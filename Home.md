@@ -1,7 +1,7 @@
 #Welcome to the vithea-kids-api wiki!
 
 
-## All endpoints are prefixed by /vithea-kids-api
+### All endpoints are prefixed by /vithea-kids-api
 
 ## Common endpoints
 
