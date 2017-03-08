@@ -22,3 +22,15 @@
 | METHOD        | ENDPOINT              | USAGE                  | RECEIVES              | RETURNS              |
 | ------------- |:---------------------:| ----------------------:| ---------------------:| --------------------:|
 | POST          | signup                | Register caregiver | | |
+| POST          | registerchild ||||
+| POST          | editchild/:child ||||
+| GET           | listchildren ||||
+| POST          | deletechild/:child ||||
+| POST          | registerexercise ||||
+| POST          | editexercise/:exercise ||||
+| GET           | listexercises ||||
+| POST          | deleteexercise/:exercise ||||
+| GET           | listtopics ||||
+| GET           | listlevels ||||
+| GET           | listresources ||||
+| POST          | uploadresources/:type ||||
