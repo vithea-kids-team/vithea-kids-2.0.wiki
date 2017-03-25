@@ -14,8 +14,7 @@
 
 | METHOD        | ENDPOINT              | USAGE                  | RECEIVES              | RETURNS              |
 | ------------- |:---------------------:| ----------------------:| ---------------------:| --------------------:|
-| GET           | greetingmessage       |                        |                       |                      |
-| GET           | listsequences         |                        |                       |                      |
+| GET           | getchildapp           |                        |                       |                      |
 
 ## Caregiver application endpoints
 
