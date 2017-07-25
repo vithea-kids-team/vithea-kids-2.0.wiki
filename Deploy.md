@@ -2,7 +2,7 @@
 	ng build --e=prod --t=production
 2. Copiar o conteúdo da pasta client/dist para a pasta server/app/public e atualizar o nome dos ficheiros em app/views/index.scala.html
 3. Na pasta server correr o comando:
-	stb dist
+	sbt dist
 4. É gerado um zip na pasta target/universal com as pastas bin, conf, lib, outra - extrair tudo para uma pasta DEPLOY
 5. Dentro da pasta conf/evolutions/default remover ficheiro 1.sql
 6. Dentro da pasta conf, ficheiro application.conf alterar o nome da base de dados para vithea_KIDS_2
