@@ -2,7 +2,7 @@
 <li> Na pasta client correr o comando:
 <p>ng build --e=prod --t=production</p>
 </li>
-<li>Copiar o conteúdo da pasta client/dist (movendo o conteúdo da pasta vithea-kids/assets para a raiz) para a pasta server/app/public e atualizar o nome dos ficheiros em app/views/index.scala.html</li>
+<li>Copiar o conteúdo da pasta client/dist (movendo o conteúdo da pasta vithea-kids/assets para a raiz) para a pasta server/public e atualizar o nome dos ficheiros em app/views/index.scala.html</li>
 <li>Na pasta server correr o comando:
 <p>sbt dist</p>
 </li>
