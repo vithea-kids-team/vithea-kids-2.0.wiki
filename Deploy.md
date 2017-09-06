@@ -18,7 +18,7 @@
 <li><b>FAZER BACKUP DO CONTEÚDO DA PASTA VITHEAKIDS2 (que está na root)</b></li>
 <li>Copiar o conteúdo da pasta DEPLOY para a pasta vitheakids2</li>
 <li>Mudar a versão do Java para exercutar o vitheakids:
-	<p>export JAVA_HOME=/opt/java/jdk_1.8.0_121 (verificar no histórico dos comandos)</p>
+	<p>export JAVA_HOME=/opt/java/jdk1.8.0_121</p>
 	<p>export PATH=$JAVA_HOME/bin:$PATH </p></li>
 <li>Verificar se a porta está disponível:
 <ul>
