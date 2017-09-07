@@ -29,6 +29,8 @@
 </ul></li>
 <li>Na pasta vitheakids2/bin executar os comandos:
 	<p>chmod +x vithea-kids (ou o nome do executável q está na pasta)</p>
-	<p>./vithea-kids -Dplay.crypto.secret=vitheakids</p>
+	<p>./vithea-kids -Dplay.crypto.secret=vitheakids &</p>
+        <p><b>Se der warning "Database needs evolutions!" correr: </b></p>
+<p>./vithea-kids -Dplay.crypto.secret=vitheakids -Dplay.evolutions.db.default.autoApply=true -Dplay.evolutions.db.default.autoApplyDowns=true &</p>
 </li>
 Should be running fine by now.
