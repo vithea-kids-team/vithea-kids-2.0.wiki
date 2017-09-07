@@ -7,7 +7,6 @@
 <p>sbt dist</p>
 </li>
 <li>É gerado um zip na pasta target/universal com as pastas bin, conf, lib, public, share - extrair tudo para uma pasta DEPLOY </li>
-<li>Dentro da pasta conf/evolutions/default remover ficheiro 1.sql</li>
 <li>Dentro da pasta conf, ficheiro application.conf alterar o nome da base de dados para vithea_KIDS_2</li>
 <li>Aceder à maquina pessoal do l2f
 <p>ssh -XC user@ssh.l2f.inesc-id.pt</p> </li>
