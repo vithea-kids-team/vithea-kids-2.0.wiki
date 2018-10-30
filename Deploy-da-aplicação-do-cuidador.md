@@ -101,7 +101,7 @@ Adicionalmente, entrar em `vitheakids2` e apagar o ficheiro `RUNNING PID`.
 
 8. Correr o comando `screen` para permitir que a aplicação fique a salvo de ser terminada passado algum tempo após o logout:
 
-`screen` (antes do logout, deve-se premir `Ctrl+A` seguido de `Ctrl+D`)
+> `screen` (antes do logout, deve-se premir `Ctrl+A` seguido de `Ctrl+D`)
 
 9. Correr a aplicação:
 
