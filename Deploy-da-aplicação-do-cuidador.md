@@ -99,9 +99,11 @@ Adicionalmente, entrar em `vitheakids2` e apagar o ficheiro `RUNNING PID`.
 
 > `chmod +x vithea-kids`
 
-8. Correr a aplicação:
+8. Correr o comando `screen` para permitir que a aplicação fique a salvo de ser terminada passado algum tempo após o logout:
 
-`TODO` falar do screen caso resulte
+`screen` (antes do logout, deve-se premir `Ctrl+A` seguido de `Ctrl+D`)
+
+9. Correr a aplicação:
 
 > `./vithea-kids -Dplay.crypto.secret=vitheakids &` (o `&` é necessário para a aplicação não terminar em resultado de outras serem corridas na consola)
 
