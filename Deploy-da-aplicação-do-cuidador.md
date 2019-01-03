@@ -39,7 +39,7 @@ Uma vez que o fornecimento das imagens carregadas pelo cuidador funciona de form
 
 > `cp -r client/dist/* server/public/`
 
-5. Entrar em `server/public/vithea-kids/assets` e mover o conteúdo dessa pasta (pastas `images` - apenas o logótipo e faviocn - e `i18n`) para `server/public/`
+5. Entrar em `server/public/vithea-kids/assets` e mover o conteúdo dessa pasta (pastas `images` - apenas o logótipo e favicon - e `i18n`) para `server/public/`
 
 ### Parte 2: Exportar o pacote completo (`deploy_script_2.sh`)
 
